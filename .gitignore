@@ -1,0 +1,5 @@
+*.yedek-*
+*.yedek
+__pycache__/
+venv/
+*.log
