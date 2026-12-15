@@ -35,7 +35,7 @@ E-posta, WhatsApp, Web ve API girdilerini güvenli, denetlenebilir bir iş akı�
 
 ## Durum
 
-Depo mimari ve araştırmayla başlıyor. Uygulama, M0'daki yeniden kullan/fork et/yeniden yaz değerlendirmesinden sonra başlar.
+Depo mimari ve araştırmayla başlamıştır. İlk uygulama parçaları eklenmiştir: salt okunur Odoo partner arama iş akışı (`n8n/workflows/001_odoo_partner_lookup.json`, M1) ve fatura JSON şeması (`schemas/invoice.schema.json`). Odoo modülü `intelligent_document`, OCR/LLM sağlayıcıları ve onay motoru henüz yoktur. Ayrıntı: `docs/M0-*.md`, `docs/M1-*.md`.
 
 ## Lisans
 

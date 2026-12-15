@@ -4,7 +4,7 @@
 
 - GitHub: https://github.com/SHapeloglu/n8nOdoo — **PUBLIC repo** (başlangıç 2026-09-28)
 - Aşama: **M0 araştırma / M1 ilk kavram kanıtı.** Yalnızca belgeler, bir JSON şeması ve salt okunur tek bir n8n iş akışı var; henüz Odoo modülü yok. Bu sunucuda çalışan bir n8n örneği yok.
-- Önce oku: `README.md` (ilkeler) → `ARCHITECTURE.md` (akış + sorumluluk sınırları) → `PROJECT_PLAN.md` / `ROADMAP.md` → `TASKS.md` → `docs/`.
+- Önce oku: `README.md` (ilkeler) → `architect.md` (akış + sorumluluk sınırları) → `PROJECT_PLAN.md` / `ROADMAP.md` → `task.md` → `docs/`.
 
 ## Depo haritası
 
@@ -25,4 +25,5 @@
 - Odoo erişimi: en az yetkili API kullanıcısı; kimlik bilgileri yalnızca n8n ortam değişkenleriyle (`ODOO_BASE_URL`, `ODOO_DB`, `ODOO_UID`, `ODOO_API_KEY`) — dışa aktarılan iş akışı JSON'unda asla. Commit etmeden önce dışa aktarımları kontrol et (public repo).
 - İş akışı dosyaları numaralıdır (`NNN_name.json`); şema değişiklikleri `schema_version`'ı artırır.
 - Tüm belgeler Türkçe yazılır (kod, komut, tanımlayıcı ve yollar olduğu gibi kalır).
-- Oturum sonunda `SESSION.md`'ye kayıt ekle ve `TASKS.md`'yi güncelle.
+- Oturum sonunda `session.md`'ye kayıt ekle ve `task.md`'yi güncelle (tek md seti: `architect.md` · `backlog.md` · `session.md` · `task.md`; büyük harfli eski kopyalar 2026-10-25'te silindi).
+- Çalışma dosyaları: `architect.md` · `backlog.md` · `session.md` · `task.md` (2026-10-25'te eklendi).

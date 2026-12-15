@@ -1,8 +1,15 @@
-# Görevler
+# task.md — n8nOdoo Görevleri
 
-## M0 — Araştırma
+> Tek görev listesi bu dosyadır (2026-10-25'te büyük harfli `TASKS.md` ile birleştirildi ve silindi). Güncel durum için `session.md` son kayıt.
 
-### Yeniden kullanım / bağımlılık analizi
+## 🔜 Sıradaki
+
+- [ ] `.gitignore` ekle (kod/venv/.env oluşmadan önce) — 2026-10-05'ten açık
+- [ ] M1 iş ortağı arama iş akışını salt okunur API kullanıcısıyla test Odoo DB'sine karşı çalıştır; `docs/M1-ODOO-PARTNER-MATCHING-API.md` kabul senaryolarını kaydet
+
+### M0 — Araştırma
+
+#### Yeniden kullanım / bağımlılık analizi
 
 - [ ] OCA DMS mimarisini incele
 - [ ] `dms_auto_classification`'ı incele
@@ -17,7 +24,7 @@
 - [ ] Güvenlik değerlendirmelerini kaydet
 - [ ] Karar ver: yeniden kullan / fork et / yeniden yaz / kaçın
 
-### Mimari
+#### Mimari
 
 - [ ] Bileşen sınırlarını dondur
 - [ ] Normalleştirilmiş belge JSON'unu tanımla
@@ -28,7 +35,7 @@
 - [ ] Idempotency stratejisini tanımla
 - [ ] Hata/dead-letter stratejisini tanımla
 
-## M1 — Depo
+### M1 — Depo
 
 - [ ] LICENSE'ı kesinleştir
 - [ ] CONTRIBUTING.md ekle
@@ -37,7 +44,7 @@
 - [ ] Issue şablonlarını ekle
 - [ ] Güvenlik politikası ekle
 
-## M2 — Odoo
+### M2 — Odoo
 
 - [ ] `intelligent_document` modülünü oluştur
 - [ ] `intelligent.document` modelini oluştur
@@ -49,7 +56,7 @@
 - [ ] Onay modelini oluştur
 - [ ] Test ekle
 
-## M3 — n8n
+### M3 — n8n
 
 - [ ] E-posta alım iş akışını oluştur
 - [ ] Dosya doğrulama alt iş akışını oluştur
@@ -58,7 +65,7 @@
 - [ ] Yeniden deneme yolunu oluştur
 - [ ] Idempotency kontrolünü oluştur
 
-## M4 — AI/OCR
+### M4 — AI/OCR
 
 - [ ] İlk OCR sağlayıcısını seç
 - [ ] İlk LLM sağlayıcısını seç
@@ -68,7 +75,7 @@
 - [ ] Düşük güven skorunu ele al
 - [ ] Prompt-injection önlemleri ekle
 
-## M5 — Fatura Kuralları
+### M5 — Fatura Kuralları
 
 - [ ] İş ortağı eşleştirme
 - [ ] Mükerrer tespiti
@@ -80,7 +87,7 @@
 - [ ] Şirket doğrulaması
 - [ ] Banka hesabı değişikliği yüksek risk kuralı
 
-## M6 — Onay
+### M6 — Onay
 
 - [ ] Onay talebi oluşturma
 - [ ] Onaylayıcıya yönlendirme
@@ -90,7 +97,7 @@
 - [ ] Süre dolumu/üst makama iletme
 - [ ] Onay kararının denetim kaydı
 
-## M7 — Tedarikçi Faturası
+### M7 — Tedarikçi Faturası
 
 - [ ] Taslak fatura oluştur
 - [ ] Orijinal belgeyi ekle
@@ -98,7 +105,7 @@
 - [ ] Mükerrer oluşturmayı engelle
 - [ ] Denetim olayını kaydet
 
-## M8 — DMS
+### M8 — DMS
 
 - [ ] OCA DMS'i kur/entegre et
 - [ ] Çalışma alanı/klasör stratejisini tanımla
@@ -106,7 +113,7 @@
 - [ ] Orijinal belgeyi arşivle
 - [ ] DMS dosyasını Odoo belgesine bağla
 
-## M9 — Kalite
+### M9 — Kalite
 
 - [ ] Birim testleri
 - [ ] Entegrasyon testleri
@@ -120,7 +127,7 @@
 - [ ] Güvenlik testi
 - [ ] Performans referans ölçümü
 
-## Gelecek
+### Gelecek
 
 - [ ] Gider belgeleri
 - [ ] Ödeme dekontları
@@ -131,3 +138,17 @@
 - [ ] Ses
 - [ ] Sözleşmeler
 - [ ] Hukuki/resmî belgeler
+
+## 🚧 Devam Eden
+
+_(şu anda boş)_
+
+## ✅ Tamamlanan
+
+- [x] 2026-10-25 — Çift md seti birleştirildi: büyük harfli `ARCHITECTURE.md`, `BACKLOG.md`, `SESSION.md`, `TASKS.md` silindi, küçük harfli set tek kaynak (kullanıcı kararı)
+- [x] 2026-10-25 — `CLAUDE.md` dosya adı atıfları ve çakışma notu güncellendi
+- [x] 2026-10-25 — Küçük harfli çalışma dosyaları (`architect.md`, `backlog.md`, `session.md`, `task.md`) oluşturuldu; `CLAUDE.md` denetlendi
+- [x] 2026-10-06 — Tüm .md belgeleri Türkçeye çevrildi
+- [x] 2026-10-05 — `CLAUDE.md`, `BACKLOG.md`, `SESSION.md` depodan türetilerek yeniden yazıldı
+- [x] 2026-09-29 — Odoo iş ortağı eşleştirme API tasarımı ve ilk n8n iş akışı (`001_odoo_partner_lookup.json`)
+- [x] 2026-09-28 — Proje belgeleri, M0 değerlendirmesi, fatura JSON şeması
